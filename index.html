@@ -203,7 +203,7 @@ footer { margin-top: 22px; font-size: 12px; color: var(--muted); text-align: cen
       </div>
       <h1>Filmes pra ver e pra indicar</h1>
       <p id="resumo"></p>
-      <span class="ver">versão 66</span>
+      <span class="ver">versão 67</span>
     </div>
   </header>
 
@@ -282,11 +282,13 @@ const DATA = {
         ["Monkey Man", "EUA e Índia, 2024", "IMDb ~6,9", "Um homem sai atrás dos criminosos que destruíram a vida da mãe numa Índia corrupta. Ação violenta e vingança, com Dev Patel na direção e no papel principal."],
         ["Onslaught", "EUA, 2026 · A24", "IMDb não achei", "Uma ex-atiradora de elite do Exército protege a filha de um esquadrão de supersoldados que fugiu para o deserto. Ação com terror, 1h32, dirigido por Adam Wingard, com Adria Arjona. Efeitos práticos elogiados; crítica mista."],
         ["Ikatan Darah (Blood Ties)", "Indonésia, 2026", "IMDb não achei", "Uma ex-atleta de pencak silat volta a lutar contra agiotas para salvar o irmão endividado. Produzido por Iko Uwais, de The Raid. Estreou na Indonésia em 30/04/2026, pode ser difícil de achar."],
+        ["Blades of the Guardians", "China, 2026", "IMDb não achei", "Espetáculo de artes marciais dirigido por Yuen Woo-ping (coreógrafo de Matrix), com Wu Jing como guarda-costas e Jet Li numa ponta. Nota em torno de 6,9 em agregador."],
+        ["Never Surrender (Serangan Balik)", "Indonésia, 2026 · Netflix", "IMDb não achei", "Um avô ex-militar protege os dois netos de uma gangue que procura um pen drive roubado. Direção de Sidharta Tata. Resenhas mistas: ação divertida, mas longa (mais de 2 horas)."],
+        ["The Sin Trade", "China, 2026", "IMDb não achei", "Um policial infiltrado, sozinho, caça traficantes de pessoas numa vila de montanha. Ação e crime de 1h38, nota em torno de 6,1 em agregador."],
       ]},
       { nome: "Thriller de investigação", pick: ["The Guilty (Den Skyldige)", "Rápido, de investigação e sem violência pesada, do jeito que você pediu."], itens: [
         ["The Guilty (Den Skyldige)", "Dinamarca, 2018", "IMDb ~7,5", "O mais ágil."],
-        ["La Isla Mínima", "Espanha, 2014", "IMDb ~7,5", ""],
-        ["O Afinador (Tuner)", "EUA, 2025", "Rotten Tomatoes ~94%", "Um afinador de piano com audição extraordinária é procurado por criminosos que querem usá-la pra abrir cofres, com Leo Woodall e Dustin Hoffman. Thriller de assalto, curto e tenso."]
+        ["La Isla Mínima", "Espanha, 2014", "IMDb ~7,5", ""]
       ]},
       { nome: "Suspense sobrenatural", pick: ["O Orfanato", "A melhor nota do grupo, mas tem alguns sustos."], nota: "Para ver com cliente que não gosta de terror.", itens: [
         ["O Segredo de Marrowbone", "Espanha e EUA, 2017", "IMDb ~6,9", ""],
@@ -316,8 +318,7 @@ const DATA = {
         ["O Ser Querido (El ser querido)", "Espanha e França, 2026", "IMDb ~7,1", "Drama sobre paternidade, dirigido por Rodrigo Sorogoyen, com Javier Bardem, Vicky Luengo e Marina Foïs. 2h15."],
         ["Josephine: Fragmentos de um Crime (Josephine)", "EUA, 2026", "IMDb não achei", "Uma menina de 8 anos presencia um crime violento num parque de São Francisco e vira a única testemunha. Dirigido por Beth de Araújo, com Channing Tatum e Gemma Chan. Dois prêmios em Sundance 2026. Pesado e contido. Ainda só nos cinemas."],
         ["Sem Amor (Loveless)", "Rússia, 2017", "IMDb ~7,6", "Um casal no meio do divórcio, que já não quer o filho, só se dá conta dele quando o menino desaparece. Drama frio e lento de Andrey Zvyagintsev, indicado ao Oscar. O mesmo tema do Kevin, visto pelo outro lado."],
-        ["Leviatã (Leviathan)", "Rússia, 2014", "IMDb ~7,6", "Um mecânico de uma cidadezinha no norte da Rússia enfrenta o prefeito corrupto que quer a terra dele, e tudo desmorona: família, casamento, amizade. Melhor roteiro em Cannes, Globo de Ouro, indicado ao Oscar. Quase 2h20, lento e amargo."],
-        ["Foi Apenas um Sonho (Revolutionary Road)", "EUA, 2008", "IMDb ~7,3", "Anos 1950: um casal do subúrbio que se achava especial caiu na vida comum, e o plano de largar tudo e ir pra Paris vira o teste do casamento. Leonardo DiCaprio e Kate Winslet, direção de Sam Mendes. Muito diálogo, brigas fortes, final pesado."],
+        ["Leviatã (Leviathan)", "Rússia, 2014", "IMDb ~7,6", "Um mecânico de uma cidadezinha no norte da Rússia enfrenta o prefeito corrupto que quer a terra dele, e tudo desmorona: família, casamento, amizade. Melhor roteiro em Cannes, Globo de Ouro, indicado ao Oscar. Quase 2h20, lento e amargo."]
       ]},
       { nome: "Vingança", itens: [
         ["Is God Is", "EUA, 2026", "IMDb não achei", "Duas irmãs gêmeas, marcadas por um passado de violência, saem numa viagem de vingança contra o pai que elas achavam morto. Western, tragédia grega e humor negro. Estreia de Aleshea Harris na direção, com Janelle Monáe e Sterling K. Brown."],
@@ -380,7 +381,8 @@ const DATA = {
         ["A Morte Te Dá Parabéns (Happy Death Day)", "EUA, 2017", "IMDb ~6,6", "Slasher com humor e loop temporal. O 1 é legal mas previsível; o 2 melhora o 1. Ver os dois."]
       ]},
       { nome: "Thriller de investigação", itens: [
-        ["Contratiempo (The Invisible Guest)", "Espanha, 2016", "IMDb ~8,0", "Muito bom mesmo. Roteiro bacana e bons atores."]
+        ["Contratiempo (The Invisible Guest)", "Espanha, 2016", "IMDb ~8,0", "Muito bom mesmo. Roteiro bacana e bons atores."],
+        ["O Afinador (Tuner)", "EUA, 2025", "Rotten Tomatoes ~94%", "Bom filme: roteiro redondinho, a gente se apega ao personagem e ele termina bem. Não é espetacular, mas é honesto e um bom entretenimento. Thriller de assalto, com Leo Woodall e Dustin Hoffman."]
       ]},
       { nome: "Comédia negra", itens: [
         ["Maçã Podre (Bad Apples)", "Reino Unido e EUA, 2026", "", "Muito bom, de muito diálogo, e um filme meio louco."],
@@ -417,11 +419,13 @@ const VISTOS = [
   ["Russian Doll", "Série, EUA, 2019", "IMDb ~7,8", "Comecei e larguei: achei lacrador, mais preocupado em passar uma mensagem política do que em contar a história.", "nao-gostei"],
   ["Deixa Ela Entrar (Let the Right One In)", "Suécia, 2008", "IMDb ~7,9", "Revi e achei muito bom. Na primeira vez não me marcou.", "indicar"],
   ["Contratiempo (The Invisible Guest)", "Espanha, 2016", "IMDb ~8,0", "Muito bom mesmo. Roteiro bacana e bons atores.", "indicar"],
+  ["O Afinador (Tuner)", "EUA, 2025", "Rotten Tomatoes ~94%", "Gostei. Roteiro redondinho, a gente se apega ao personagem e ele finaliza bem. Não é espetacular, mas é honesto e um bom entretenimento. Vai pra indicados.", "indicar"],
   ["Durante a Tormenta (Mirage)", "Espanha, 2018", "IMDb ~7,0", "Bom filme, não perdi meu tempo. Mas achei furos no roteiro e o final não bateu, e eu vejo muito filme de loop temporal. Não é pra indicar.", "gostei"],
   ["Kill", "Índia, 2023", "IMDb ~7,6", "Muito bom mesmo: ação, porradaria do início ao fim, com uma história bacana e bem feito. Gostei bastante.", "indicar"],
   ["Foge, Coelho (Run Rabbit Run)", "Austrália, 2023", "IMDb não achei", "Não gostei: se estende demais e fica repetindo a mesma coisa. Não acontece muita coisa, e é tudo aberto a interpretação (espírito ou cabeça da personagem). Um coelho que aparece toda hora sem função. Vai criando clímax e termina em anticlímax: promete e não entrega nada.", "nao-gostei"],
   ["The Furious", "Hong Kong, 2025", "IMDb não achei", "Gostei: pancadaria, violência, sangue, num ritmo frenético. Vai pra indicados.", "indicar"],
   ["Is This Thing On?", "EUA, 2025", "IMDb não achei", "Filme bom, gostei. Tem diálogo, evolução de personagem e consequência: sai do ponto A pro B. Mas a história é mais fraca e a execução mais simples. Nem ri muito nem me emocionei muito. Ainda assim, bem melhor que A Lula e a Baleia. Não é pra indicar.", "gostei"],
+  ["Foi Apenas um Sonho (Revolutionary Road)", "EUA, 2008", "IMDb ~7,3", "Revi: na primeira vez, na época da separação, me identifiquei mais e gostei mais. Hoje achei bom, mas o roteiro não é tão fantástico. Estranhei o personagem do filho da amiga, que só serve pra falar o que ela pensa. Não vai pra indicados.", "gostei"],
   ["Amor e Monstros (Love and Monsters)", "EUA, 2020", "IMDb ~6,9", "Filminho bacana, gostei. Mas não vai pra indicados.", "gostei"],
   ["Vizinhos (Neighbors)", "EUA, 2014", "IMDb ~6,3", "Muito bom e bem engraçado. Comédia idiota, do tipo que eu gosto.", "indicar"],
   ["Missão Madrinha de Casamento (Bridesmaids)", "EUA, 2011", "IMDb ~6,8", "Bem engraçado.", "indicar"],
@@ -477,6 +481,7 @@ const SINOPSE = {
   "Deixa Ela Entrar (Let the Right One In)": "Na Suécia do começo dos anos 80, um menino de 12 anos que sofre bullying se aproxima da nova vizinha, uma menina misteriosa que só aparece à noite. Terror sueco.",
   "A Morte Te Dá Parabéns (Happy Death Day)": "Uma universitária revive o dia do próprio aniversário, que sempre termina com ela assassinada, e precisa descobrir quem é o criminoso. Slasher com humor e loop temporal. Tem continuação.",
   "Contratiempo (The Invisible Guest)": "Um empresário acusado de matar a amante conta sua versão da noite do crime à advogada que vai defendê-lo. Thriller espanhol de mistério.",
+  "O Afinador (Tuner)": "Um afinador de piano com audição extraordinária é procurado por criminosos que querem usá-la pra abrir cofres. Thriller de assalto curto e tenso, com Leo Woodall e Dustin Hoffman.",
   "The Awakening (O Despertar)": "Inglaterra, 1921. Uma escritora que desmascara fraudes espíritas é chamada a um colégio interno onde dizem haver um fantasma."
 };
 const descr = (i) => (window.PUBLICO && SINOPSE[i[0]]) || i[3];
