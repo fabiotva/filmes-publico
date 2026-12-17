@@ -203,7 +203,7 @@ footer { margin-top: 22px; font-size: 12px; color: var(--muted); text-align: cen
       </div>
       <h1>Filmes pra ver e pra indicar</h1>
       <p id="resumo"></p>
-      <span class="ver">versão 67</span>
+      <span class="ver">versão 68</span>
     </div>
   </header>
 
@@ -336,7 +336,10 @@ const DATA = {
         ["Aconteceu Naquela Noite (It Happened One Night)", "EUA, 1934 · preto e branco", "IMDb ~8,1", "Uma herdeira fugida e um repórter viajam juntos. A base da comédia romântica moderna, ainda engraçada."],
         ["A Princesa e o Plebeu (Roman Holiday)", "EUA, 1953 · preto e branco", "IMDb ~8,0", "Uma princesa foge por um dia em Roma e passa o dia com um jornalista. Doce, com a Audrey Hepburn."],
         ["Desencanto (Brief Encounter)", "Reino Unido, 1945 · preto e branco", "IMDb ~8,1", "Duas pessoas casadas se conhecem numa estação de trem. Contido e triste, desses que fazem chorar. Pouco conhecido."],
-        ["Casablanca", "EUA, 1942 · preto e branco", "IMDb ~8,5", "Romance com guerra e suspense. O mais famoso da lista."]
+        ["Casablanca", "EUA, 1942 · preto e branco", "IMDb ~8,5", "Romance com guerra e suspense. O mais famoso da lista."],
+        ["12 Homens e uma Sentença (12 Angry Men)", "EUA, 1957 · preto e branco", "IMDb ~9,0", "Doze jurados numa sala decidem se um rapaz é culpado. Só conversa, e cada um muda ou se revela."],
+        ["Golpe de Mestre (The Sting)", "EUA, 1973", "IMDb ~8,3", "Dois trapaceiros armam um golpe contra um gângster, com Paul Newman e Robert Redford. Leve, esperto e com final que fecha."],
+        ["Harry e Sally: Feitos um para o Outro (When Harry Met Sally)", "EUA, 1989", "IMDb ~7,7", "Dois conhecidos se reencontram ao longo dos anos discutindo se homem e mulher podem ser só amigos. Comédia romântica de conversa."]
       ]}
     ]
   },
@@ -366,6 +369,7 @@ const DATA = {
         ["Reine Sobre Mim (Reign Over Me)", "EUA, 2007", "", "Já assisti e gostei. Um homem que perdeu a família no 11 de setembro vive isolado, até reencontrar um ex-colega de faculdade. Drama de amizade e luto, com Adam Sandler e Don Cheadle."],
         ["Precisamos Falar Sobre o Kevin (We Need to Talk About Kevin)", "Reino Unido e EUA, 2011", "IMDb ~7,5", "Gostei. Uma mãe e um filho que nunca se encaixaram, e que juntos deram nisso. Faz pensar. Pesado, lento e sem alívio; avisar quem for ver."],
         ["História de um Casamento (Marriage Story)", "EUA, 2019", "IMDb ~7,9", "Adoro esse filme. Muito bom mesmo, me tocou profundamente: me identifico muito. Excelente atuação da Scarlett Johansson, e uma história completa, com arco fechado e evolução dos personagens."]
+        ["Estamos Todos Bem (Everybody's Fine)", "EUA, 2009", "IMDb ~7,1", "Filme muito bacana, um drama sobre a relação de um pai com os filhos. Me identifiquei muito. Com Robert De Niro."],
       ]},
       { nome: "Ação", itens: [
         ["A Ladra Solitária (The Isolate Thief)", "EUA, 2026", "", "Faroeste de suspense na Guerra Civil, com Mackenzie Foy e Sean Bean. A crítica ficou dividida. É violento, avisar quem for ver."],
@@ -432,7 +436,9 @@ const VISTOS = [
   ["Os Meyerowitz (The Meyerowitz Stories)", "EUA, 2017", "", "Adorei. Vida de família, constrangedora e dramática, com muito diálogo e bons atores.", "indicar"],
   ["Reine Sobre Mim (Reign Over Me)", "EUA, 2007", "", "Já assisti e gostei.", "indicar"],
   ["História de um Casamento (Marriage Story)", "EUA, 2019", "IMDb ~7,9", "Adoro, muito bom mesmo. Me identifico muito, me tocou profundamente. Excelente atuação da Scarlett Johansson; história completa, com evolução de personagem.", "indicar"],
+  ["Estamos Todos Bem (Everybody's Fine)", "EUA, 2009", "IMDb ~7,1", "Filme muito bacana, um drama sobre a relação de um pai com os filhos. Me identifiquei muito. Com Robert De Niro.", "indicar"],
   ["Precisamos Falar Sobre o Kevin (We Need to Talk About Kevin)", "Reino Unido e EUA, 2011", "IMDb ~7,5", "Gostei. Mãe e filho que não combinavam, e juntos deram nisso. Faz pensar.", "indicar"],
+  ["Conta Comigo (Stand By Me)", "EUA, 1986", "IMDb ~8,1", "Interessante e bom, mas é um filme de época: as conversas são daquele tempo e hoje não bate igual. Não indico.", "gostei"],
   ["Operação Invasão (The Raid)", "Indonésia, 2011", "IMDb ~7,6", "Gostei, mas não tanto: os outros filmes indonésios que vi achei melhores. Não vai pra indicados.", "gostei"],
   ["Antes do Amanhecer (Before Sunrise)", "EUA e Áustria, 1995", "IMDb ~8,1", "Gosto um pouco. Muito diálogo, mas de um casal jovem e imaturo, e me irrito um pouco com a moça.", "gostei"],
   ["Antes do Pôr do Sol (Before Sunset)", "EUA, 2004", "IMDb ~8,0", "Já vi; parte de uma excelente trilogia.", "gostei"],
@@ -472,6 +478,7 @@ const SINOPSE = {
   "Vizinhos (Neighbors)": "Um casal com um bebê recém-nascido vê uma fraternidade de estudantes se mudar pra casa ao lado, e a convivência vira guerra. Comédia com Seth Rogen, Zac Efron e Rose Byrne. Direção de Nicholas Stoller.",
   "Missão Madrinha de Casamento (Bridesmaids)": "A melhor amiga da noiva se atrapalha toda enquanto disputa com outra madrinha o posto de madrinha principal. Comédia com Kristen Wiig. Direção de Paul Feig.",
   "História de um Casamento (Marriage Story)": "Um diretor de teatro e uma atriz enfrentam um divórcio que começa amigável e vira uma disputa dura pela guarda do filho, entre Nova York e Los Angeles. Drama de Noah Baumbach, com Adam Driver e Scarlett Johansson.",
+  "Estamos Todos Bem (Everybody's Fine)": "Um viúvo viaja pelo país para rever os filhos adultos e descobre que eles escondem coisas dele. Drama de Kirk Jones, com Robert De Niro, Drew Barrymore, Kate Beckinsale e Sam Rockwell.",
   "Precisamos Falar Sobre o Kevin (We Need to Talk About Kevin)": "Uma mãe convive com um filho frio e cruel desde bebê, e o filme alterna a infância dele com a vida dela depois de uma tragédia. Com Tilda Swinton e Ezra Miller. Direção de Lynne Ramsay. Lento, perturbador e sem alívio.",
   "Reine Sobre Mim (Reign Over Me)": "Um homem que perdeu a família no 11 de setembro vive isolado e em negação, até reencontrar um ex-colega de faculdade. Drama de amizade e luto, com Adam Sandler e Don Cheadle. Direção de Mike Binder.",
   "Os Meyerowitz (The Meyerowitz Stories)": "Os filhos adultos de um escultor velho e egocêntrico disputam a atenção do pai e acertam contas de família. Comédia dramática com Dustin Hoffman, Adam Sandler e Ben Stiller. Direção de Noah Baumbach.",
